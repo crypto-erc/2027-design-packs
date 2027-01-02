@@ -14,7 +14,7 @@ Ready-to-paste metadata for uploading `coloring/2027-coloring-interior.pdf` +
 > clean black line art on white paper with generous margins, designed for colored pencils,
 > gel pens or markers.
 >
-> - 30 unique designs, no repeats
+> - 30 original line-art pages across 15 motif families — no copied pages
 > - 8.5 × 11 in (US Letter), one design per page
 > - Thick, clean outlines — easy to color, no shading required
 > - Great for relaxation, holiday gifts, classroom calm-down time and travel
